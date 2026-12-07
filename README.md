@@ -12,6 +12,11 @@
   <a href="https://wa.me/5579996826085"><img src="https://img.shields.io/badge/WhatsApp-(79)_9_9682--6085-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
+<p align="center">
+  <a href="https://odilonluccas.github.io"><img src="https://odilonluccas.github.io/og.png" width="640" alt="Meu portfólio: odilonluccas.github.io"/></a><br/>
+  <sub>👆 Clique para ver meu portfólio completo, com experiência, projetos e <a href="https://odilonluccas.github.io/curriculo-odilon-luccas.pdf">currículo em PDF</a></sub>
+</p>
+
 ---
 
 ## Sobre mim
@@ -31,7 +36,10 @@ Uso este GitHub para documentar ferramentas que criei para o trabalho e os labor
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [**Monitor de chamados GLPI**](https://github.com/OdilonLuccas/glpi-ticket-monitor) | App para Windows e Debian que acompanha a fila do GLPI, assume os chamados novos, aplica o modelo de acompanhamento e avisa o técnico. Nasceu de uma necessidade real do service desk. | Python · Playwright · Tkinter · GLPI |
+| [**Claude no Firefox**](https://github.com/OdilonLuccas/claude-firefox) | Extensão que deixa um assistente de IA controlar o Firefox numa janela separada, com indicadores visuais, botão de pausa e proteção das abas do usuário. | JavaScript · Python · MCP |
 | [**Agente de IA para análise de vulnerabilidades**](https://github.com/OdilonLuccas/dio_final_projeto) | Projeto final do Bootcamp Santander Cibersegurança. Agente que analisa falhas como um profissional: contexto, causa (CWE), técnica (MITRE ATT&CK), severidade e correção. Inclui laboratório de SQL Injection. | Python · AppSec · MITRE ATT&CK · IA |
+| [**Curso: Servidores Linux na Prática**](https://github.com/OdilonLuccas/servidores-linux-na-pratica) | Curso gratuito no [YouTube](https://www.youtube.com/playlist?list=PLX-2Ss2Z7fNiMcUyf-Yk9MB3byCBI6dvf) para iniciantes montarem um servidor Ubuntu com GLPI, com exercícios em cada módulo. | Linux · Ubuntu Server · VirtualBox |
+| [**Assistente de investimentos com RPA, n8n e IA**](https://github.com/OdilonLuccas/dio-lab-assistente-investimentos-rpa-n8n) | Coleta dados com Python, cruza perfis no n8n e gera mensagens personalizadas com IA generativa. | n8n · Python · RPA |
 | [**Força bruta em ambiente controlado**](https://github.com/OdilonLuccas/projeto-bruteforce-dio) | Ataques de força bruta e password spraying contra FTP, DVWA e SMB em rede isolada, com as mitigações de cada cenário. | Kali Linux · Medusa · Nmap · SMB |
 | [**Ransomware e keylogger: estudo de defesa**](https://github.com/OdilonLuccas/simulacao-malware-ransomware-keylogger) | Como esses malwares funcionam e como se defender em camadas: EDR, firewall, backup 3-2-1, MFA e menor privilégio. | Segurança defensiva |
 | [**Caderno de Linux e administração de sistemas**](https://github.com/OdilonLuccas/dio-linux-notebooklm) | Miniguia de estudos de Linux: kernel, permissões, processos, SELinux/AppArmor e troubleshooting, com fontes e prompts reutilizáveis. | Linux · NotebookLM |
