@@ -22,7 +22,7 @@
 
 ## Sobre mim
 
-Trabalho com suporte N2 e infraestrutura em dois ambientes onde parar não é opção: a **Justiça Federal de Sergipe** (pela Lanlink) e a **Rede Primavera Saúde**, onde sou o técnico do plantão noturno. Antes da TI, passei cerca de 9 anos na gastronomia e no varejo, e trouxe de lá o atendimento ao público e a calma sob pressão.
+Trabalho com suporte N2 e infraestrutura em dois ambientes onde parar não é opção: a **Justiça Federal de Sergipe** (pela Lanlink) e a **Rede Primavera Saúde**, onde atuo no plantão noturno. Antes da TI, passei cerca de 9 anos na gastronomia e no varejo, e trouxe de lá o atendimento ao público e a calma sob pressão.
 
 Uso este GitHub para documentar ferramentas que criei para o trabalho e os laboratórios de segurança e infraestrutura que monto nos estudos.
 
