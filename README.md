@@ -57,7 +57,7 @@ Meus projetos seguem três trilhas que se cruzam: **suporte e infraestrutura →
 
 **Suporte e ITSM:** Service Desk N1/N2, GLPI, ITIL 4, SLA, base de conhecimento e documentação técnica
 
-**Sistemas:** Windows 10/11, Windows Server, Microsoft 365, Active Directory, Linux (Debian, Ubuntu Server), PJe/PJeOffice
+**Sistemas:** Windows 10/11, Windows Server, Microsoft 365, Active Directory, Linux (Debian, Ubuntu Server)
 
 **Redes:** TCP/IP, DNS, DHCP, VLANs, roteamento, IPv6, VPN (FortiClient, WireGuard), Cisco Packet Tracer
 
